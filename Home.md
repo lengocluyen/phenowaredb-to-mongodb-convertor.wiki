@@ -12,4 +12,5 @@ We have 5 groups of important data:
 The data are saved in two table: WeightingResults and WeightProfiles
 ![WeightingResults](http://i1058.photobucket.com/albums/t418/lengocluyen/Screenshot%20from%202015-06-23%20110729_zpspycoatvk.png)
 ![WeightingProfiles](http://i1058.photobucket.com/albums/t418/lengocluyen/Screenshot%20from%202015-06-23%20110758_zpsuslyj85o.png)
-The structure of schema json for the data Weighting
+The structure of schema json for the data Weighting:
+![JSON Schema Weighing](http://i1058.photobucket.com/albums/t418/lengocluyen/Screenshot%20from%202015-06-23%20151959_zpsgh6shsdk.png)
