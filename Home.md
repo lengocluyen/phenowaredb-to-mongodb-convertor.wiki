@@ -3,9 +3,8 @@ We have 5 groups of important data:
 + ImageAnalysis
 
 + ImageAnalysisProcessing
-***
-ImageAnalysisProcessing{
-	configuration {
+> ImageAnalysisProcessing{
+> 	configuration {
 		provider: "phenowaredb",
 		imageAnalysisProcessingid: int
 		imageAnalysisProcessingname: string
