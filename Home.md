@@ -4,17 +4,18 @@ We have 5 groups of important data:
 
 + ImageAnalysisProcessing
 `
->ImageAnalysisProcessing{
->	configuration {
->		provider: "phenowaredb",
->		imageAnalysisProcessingid: int
->		imageAnalysisProcessingname: string
->	}
->	validatedProcess: bool,
->	deletedProcess: bool,
->	description: string,
->	processingScript: binaire
->}
+***
+ImageAnalysisProcessing{
+	configuration {
+		provider: "phenowaredb",
+		imageAnalysisProcessingid: int
+		imageAnalysisProcessingname: string
+	}
+	validatedProcess: bool,
+	deletedProcess: bool,
+	description: string,
+	processingScript: binaire
+}
 `
 + Image
 
