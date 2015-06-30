@@ -3,7 +3,6 @@ We have 5 groups of important data:
 + ImageAnalysis
 
 + ImageAnalysisProcessing
-`
 ***
 ImageAnalysisProcessing{
 	configuration {
@@ -16,7 +15,7 @@ ImageAnalysisProcessing{
 	description: string,
 	processingScript: binaire
 }
-`
+
 + Image
 
 + CameraProfile
